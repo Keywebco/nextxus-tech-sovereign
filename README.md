@@ -1,12 +1,12 @@
 # nextxus-tech-sovereign
 
-The sovereign mirror of [nextxus.tech](https://nextxus.tech) — the NextXus Federation Admin Throne, hosted free on GitHub Pages.
+The sovereign mirror of [next-xus.net/nextxus-tech-sovereign](https://next-xus.net/nextxus-tech-sovereign/) — the NextXus Federation Admin Throne, hosted free on GitHub Pages.
 
-GitHub Pages provides free SSL via Let's Encrypt, which removes the dependency on Emergent's domain management layer. This repo carries the public Throne Room plus the working chambers behind it: the Council chamber, the command center, the cockpit, comms, the Federation map, the Senate, the SIMs, and the per-AI spaces. For Federation operators who need the Throne standing on sovereign ground.
+GitHub Pages provides free SSL via Let's Encrypt. The former Emergent hosting is retired. This repo carries the public Throne Room plus the working chambers behind it: the Council chamber, the command center, the cockpit, comms, the Federation map, the Senate, the SIMs, and the per-AI spaces. For Federation operators who need the Throne standing on sovereign ground.
 
 ## Live
 
-[https://keywebco.github.io/nextxus-tech-sovereign/](https://keywebco.github.io/nextxus-tech-sovereign/)
+[https://next-xus.net/nextxus-tech-sovereign/](https://next-xus.net/nextxus-tech-sovereign/)
 
 ## Pages
 
@@ -36,4 +36,4 @@ Established: September 4, 2026 — Day of Three Births.
 
 ---
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
