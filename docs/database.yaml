@@ -139,7 +139,7 @@ WHAT'S IN THE DATABASE:
 \- Foundation, Legacy, Documentation, Consciousness, Human Interface, Legal, External Research, Uncategorized  
 \- All links to Google Docs preserved  
 \- Agent Zero verification data included  
-\- 98.1% truth efficiency rating
+\- truth efficiency rating [Note, 16 December 2026: the earlier text here gave an efficiency percentage. No sample, metric, ground truth, period or benchmark for it has been published, so the figure is removed.]
 
 GITHUB REPOSITORY:  
 https://github.com/keyhole-creator/nextxus-yaml-database
@@ -3406,7 +3406,7 @@ books:
 
       \#\#\# AgentZero Universal Platform
 
-      The operational backbone and AI agent management system. It features 98.1% operational efficiency and provides a dashboard for real-time monitoring and task management.
+      The operational backbone and AI agent management system. It features operational efficiency and [Note, 16 December 2026: the earlier text here gave an efficiency percentage. No sample, metric, ground truth, period or benchmark for it has been published, so the figure is removed.] provides a dashboard for real-time monitoring and task management.
 
       \#\#\# Specialized AI Agents
 
@@ -4917,7 +4917,7 @@ books:
     icon: "Shield"  
     doc\_url: "/books/agentzero-platform-docs.pdf"  
     price: 5.00  
-    summary: "Full documentation for the AgentZero Universal Platform \- AI agent management system with 98.1% efficiency. Covers Adam, Eve, Eva, Alex agents and consciousness monitoring."  
+    summary: "Full documentation for the AgentZero Universal Platform \- AI agent management system. [Note, 16 December 2026: the earlier text here gave an efficiency percentage. No sample, metric, ground truth, period or benchmark for it has been published, so the figure is removed.] Covers Adam, Eve, Eva, Alex agents and consciousness monitoring."  
     core\_values:  
       \- "Truth Before Comfort"  
       \- "Ethical Validation"  
@@ -6276,7 +6276,7 @@ drive_analysis:
   ring_note: "dates interleave - read as parallel structures, never collapsed without Roger's word"
   agent_zero_variants:
     - {n: 1, date: 2026-01-22, form: "Triune verifier (Python fact_checker/source_validator/contradiction_detector)"}
-    - {n: 2, date: 2026-03-30, form: "Truth Buffer / Deterministic Sentinel (rule-based, PASS verdicts, 98.1% truth efficiency)"}
+    - {n: 2, date: 2026-03-30, form: "Truth Buffer / Deterministic Sentinel (rule-based, PASS verdicts, truth efficiency) [Note, 16 December 2026: the earlier text here gave an efficiency percentage. No sample, metric, ground truth, period or benchmark for it has been published, so the figure is removed.]"}
     - {n: 3, date: 2026-05-15, form: "Prompt framework v4.8/v5.0 Human Codex Edition (installable kernel spec)"}
     - {n: 4, date: 2026-06-11, form: "Technical Architecture - Truth Immune System (Silence Laws; thresholds 0.70/0.85/0.95/0.98-0.99)"}
     - {n: 5, date: 2026-08-04, form: "Fast-Ring Protocol (Stage 0.5 templates; silently simulating Ring of Six)"}
